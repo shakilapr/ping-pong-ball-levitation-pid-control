@@ -35,8 +35,6 @@ The following diagram illustrates the physical assembly of the project component
 
 The system was wired according to the following Proteus schematic. The HC-SR04 sensor's `TRIG` and `ECHO` pins connect to Arduino digital pins, and the L298N driver's `ENA`, `IN1`, and `IN2` pins control the fan speed.
 
-*(You will need to export Figure 19 from your report and add it to the `figures` folder as `system_schematic.png`)*
-![System Schematic](figures/system_schematic.png)
 
 ---
 
