@@ -51,9 +51,8 @@ Initially, the system was manually tuned to find a semi-stable state (P=2.0, I=5
 The collected data was imported into the **MATLAB System Identification Toolbox**. A 2nd-order continuous-time transfer function (`tf3`) was identified as a good fit for the plant.
 
 **Identified Plant Transfer Function ($G_p(s)$):**
-$$
-G_p(s) = \frac{6.703s + 4.614}{s^2 + 7.121s + 4.619}
-$$
+
+$$G_p(s) = \frac{6.703s + 4.614}{s^2 + 7.121s + 4.619}$$
 
 This transfer function was then used in the `Indirect_Method.slx` Simulink model to tune a continuous PID controller.
 
