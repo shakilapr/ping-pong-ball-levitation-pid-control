@@ -54,6 +54,7 @@ The collected data was imported into the **MATLAB System Identification Toolbox*
 
 $$G_p(s) = \frac{6.703s + 4.614}{s^2 + 7.121s + 4.619}$$
 
+
 This transfer function was then used in the `Indirect_Method.slx` Simulink model to tune a continuous PID controller.
 
 ![Continuous Block Diagram](figures/continuous_block_diagram.png)
@@ -93,6 +94,7 @@ This resulted in the following discrete scope response.
 ![Scope Response (Direct Method)](figures/scope_response_direct.png)
 
 ---
+
 
 ## Repository Code
 
